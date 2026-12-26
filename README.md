@@ -1,5 +1,7 @@
 # Portfólio — Modelo 2
 
+![Prévia do portfólio modelo 2](assets/capa.png)
+
 Este é o meu segundo modelo de portfólio. Eu criei esta versão para testar uma direção visual diferente da principal: modo claro, base em azul, branco e preto e uma apresentação mais leve.
 
 Site publicado: https://vitor-muniz-design.github.io/portfolio-modelo-2/
@@ -49,3 +51,8 @@ Eu não quis substituir o primeiro modelo. Os dois têm objetivos diferentes e m
 ## O que aprendi
 
 Neste modelo eu pratiquei modo claro, contraste com cores frias, composição editorial e adaptação de uma identidade para outro clima visual sem perder reconhecimento.
+
+## English summary
+
+This is my second portfolio concept, built with HTML, CSS and JavaScript to explore a light visual direction in blue, white and black.
+
